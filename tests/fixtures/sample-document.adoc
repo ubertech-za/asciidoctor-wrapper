@@ -1,0 +1,105 @@
+= Sample AsciiDoc Document
+John Doe <john.doe@example.com>
+v1.0, 2024-01-01
+:toc: left
+:toclevels: 3
+:sectnums:
+:source-highlighter: rouge
+
+== Introduction
+
+This is a sample AsciiDoc document used for testing the asciidoctor-wrapper package.
+
+The document contains various elements to test different styling features:
+
+* *Bold text*
+* _Italic text_
+* `Monospace text`
+* https://example.com[External links]
+
+== Code Examples
+
+=== PHP Code
+
+[source,php]
+----
+<?php
+
+class AsciidoctorWrapper
+{
+    public function convert(string $input, string $output): array
+    {
+        return ['success' => true];
+    }
+}
+----
+
+=== JSON Configuration
+
+[source,json]
+----
+{
+  "name": "sample-theme",
+  "colors": {
+    "primary": "#2563eb",
+    "secondary": "#64748b"
+  }
+}
+----
+
+== Lists and Tables
+
+=== Ordered List
+
+1. First item
+2. Second item
+   a. Sub-item A
+   b. Sub-item B
+3. Third item
+
+=== Unordered List
+
+* Item one
+* Item two
+** Nested item
+** Another nested item
+* Item three
+
+=== Table Example
+
+[cols="1,2,1"]
+|===
+| Name | Description | Status
+
+| Theme Engine
+| Handles theme loading and inheritance
+| Complete
+
+| Style Manager
+| Manages style objects and JSON configuration
+| In Progress
+
+| Font Manager
+| Handles custom fonts for PDF output
+| Planned
+|===
+
+== Advanced Features
+
+=== Callouts and Admonitions
+
+IMPORTANT: This is an important note about the styling system.
+
+TIP: Use the theme inheritance feature to build upon existing themes.
+
+WARNING: Always validate your theme JSON before using it in production.
+
+=== Mathematical Expressions
+
+The quadratic formula is: latexmath:[x = \frac{-b \pm \sqrt{b^2-4ac}}{2a}]
+
+== Conclusion
+
+This document demonstrates various AsciiDoc features that should be properly styled by the theme system.
+
+The asciidoctor-wrapper package should handle all these elements with custom styling applied through the theme configuration.

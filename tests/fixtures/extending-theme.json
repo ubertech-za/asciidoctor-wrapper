@@ -1,0 +1,20 @@
+{
+  "name": "extending-theme",
+  "extends": "sample-theme",
+  "colors": {
+    "primary": "#dc2626",
+    "secondary": "#64748b",
+    "accent": "#059669",
+    "text": "#0f172a",
+    "background": "#ffffff"
+  },
+  "styles": {
+    "heading1": {
+      "color": "#dc2626"
+    },
+    "paragraph": {
+      "color": "#374151",
+      "margin": "0 0 12pt 0"
+    }
+  }
+}

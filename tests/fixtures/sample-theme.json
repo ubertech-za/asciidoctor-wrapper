@@ -1,0 +1,66 @@
+{
+  "name": "sample-theme",
+  "colors": {
+    "primary": "#2563eb",
+    "secondary": "#64748b",
+    "accent": "#059669",
+    "text": "#0f172a",
+    "background": "#ffffff"
+  },
+  "fonts": {
+    "primary": {
+      "family": "Inter",
+      "size": "11pt",
+      "weight": "normal",
+      "style": "normal"
+    },
+    "heading": {
+      "family": "Inter",
+      "size": "18pt",
+      "weight": "bold",
+      "style": "normal"
+    },
+    "mono": {
+      "family": "JetBrains Mono",
+      "size": "9pt",
+      "weight": "normal",
+      "style": "normal"
+    }
+  },
+  "styles": {
+    "document": {
+      "color": "#0f172a",
+      "font": {
+        "family": "Inter",
+        "size": "11pt"
+      }
+    },
+    "heading1": {
+      "color": "#2563eb",
+      "font": {
+        "family": "Inter",
+        "size": "24pt",
+        "weight": "bold"
+      },
+      "margin": "20pt 0 10pt 0"
+    },
+    "heading2": {
+      "color": "#2563eb",
+      "font": {
+        "family": "Inter",
+        "size": "20pt",
+        "weight": "bold"
+      },
+      "margin": "16pt 0 8pt 0"
+    },
+    "code_block": {
+      "font": {
+        "family": "JetBrains Mono",
+        "size": "9pt"
+      },
+      "backgroundColor": "#f8fafc",
+      "border": "1pt solid #e2e8f0",
+      "padding": "8pt"
+    }
+  }
+}
